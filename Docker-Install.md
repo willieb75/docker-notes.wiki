@@ -1,4 +1,8 @@
 # Docker Install
+## Update Ubuntu
+```
+apt update && apt upgrade -y
+```
 
     sudo apt-get install -y ca-certificates curl gnupg lsb-release
 <br>
